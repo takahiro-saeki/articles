@@ -1,8 +1,9 @@
 ---
+devto_id: 5142448
 title: "Separate acceptance criteria from verification results in Plane work handed to Codex"
-published: false
+published: true
 tags: plane, ai, productivity
-canonical_url: null
+canonical_url: https://qiita.com/hiro123/items/26630a80a59741cd4f51
 ---
 
 "Use consistent permissions across Web, iOS, and Android" is an acceptance criterion. "Verified on Web; mobile device checks remain" is a result. Keeping these separate in a Plane description handed to Codex makes the required behavior and the remaining work distinguishable.

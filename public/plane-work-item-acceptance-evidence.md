@@ -5,11 +5,11 @@ tags:
   - Codex
   - タスク管理
 private: false
-updated_at: null
-id: null
+updated_at: "2026-11-29T13:11:52+09:00"
+id: 26630a80a59741cd4f51
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 
 「Web・iOS・Androidで同じ権限にする」は完了条件です。「Webでは確認したが、モバイル実機は未確認」は結果です。Codexへ実装を渡すPlaneの本文では、この二つを別々に書くと、何を満たすべきかと、何が残っているかを読み分けられます。

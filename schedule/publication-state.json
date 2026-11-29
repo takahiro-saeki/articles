@@ -471,6 +471,15 @@
       "devto_id": 5136750,
       "devto_url": "https://dev.to/hirodeath/do-more-client-boundaries-mean-more-javascript-comparing-one-entry-with-two-2ahm",
       "verified_at": "2026-11-28T07:38:35.138Z"
+    },
+    "plane-work-item-acceptance-evidence": {
+      "platform": "qiita",
+      "status": "verified",
+      "canonical_url": "https://qiita.com/hiro123/items/26630a80a59741cd4f51",
+      "published_at": "2026-11-29T13:11:52+09:00",
+      "devto_id": 5142448,
+      "devto_url": "https://dev.to/hirodeath/separate-acceptance-criteria-from-verification-results-in-plane-work-handed-to-codex-244p",
+      "verified_at": "2026-11-29T04:11:52.689Z"
     }
   }
 }
