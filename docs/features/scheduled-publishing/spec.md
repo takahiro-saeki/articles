@@ -2,7 +2,7 @@
 
 - 機能ID: scheduled-publishing
 - 対象: 個人リポジトリ takahiro-saeki/articles
-- 最終確認日: 2026-11-29 18:33 JST
+- 最終確認日: 2026-11-30 18:33 JST
 - 比較基準: main c393e18960b3712b655e01a646aea44aafeb2efb
 - 変更ブランチ: codex/weekly-zenn-qiita
 - Plane: [articles (ART)](https://app.plane.so/hiro-work/projects/d4c06eb2-dcab-4871-a8ff-53e3a5427398/issues/)。2026-10-08のユーザー依頼でhiro-workに作成。[運用Wiki](https://app.plane.so/hiro-work/projects/d4c06eb2-dcab-4871-a8ff-53e3a5427398/pages/3dbae505-c466-448f-9122-8611396127b4)へ同期・読み戻し確認済み。
@@ -492,3 +492,11 @@ P16「Codexへ渡すPlaneの本文には、完了条件と確認結果を別々�
 18:33 JSTにmain `0195651` の原稿と10/8〜11/29の53組を照合した。日英106ページをログインせず取得し、Qiita 46本・Zenn 7本・dev.to 53本の公開APIと実ページを確認した。既刊52組のIDと初回公開日時、英語53本のcanonicalが一致した。公開と再確認の両runでテスト12件と日英の公開検証が成功した。[公開run](https://github.com/takahiro-saeki/articles/actions/runs/46223707115)／[再確認run](https://github.com/takahiro-saeki/articles/actions/runs/46237086848)／[53組の点検記録](../../../production/2026-09/scheduling/publication-check-2026-11-29.json)
 
 制作進捗表では75/90組が公開確認済み。残り15組は日本語のQiita 13本とZenn 2本。次は11/30のQiita（P18）、次のZennは12/5、最終予定は12/14。期限超過の未完了はなく、公開は予約実行で完了した。ART-53をDone、ART-1をIn Progressとして記録した。[ART-53](https://app.plane.so/hiro-work/browse/ART-53/)／[ART-1](https://app.plane.so/hiro-work/browse/ART-1/)
+
+### 2026-11-30の公開確認
+
+P18「Planeで個人開発を止めるとき、CancelledとArchiveに何を残すか」は13:45:03 JSTにQiitaで公開された（ID 6db028e5a0368b9f4ff2）。09:00の目標から4時間45分3秒遅れた。英語版は1秒後の13:45:04 JSTに公開された（dev.to ID 5148808）。英語版の公開APIとHTMLのcanonicalは日本語版の公開URLと一致した。[Qiita](https://qiita.com/hiro123/items/6db028e5a0368b9f4ff2)／[dev.to](https://dev.to/hirodeath/what-to-record-before-cancelling-or-archiving-personal-work-in-plane-4jge)
+
+18:33 JSTにmain `7c5a34e` の原稿と10/8〜11/30の54組を照合した。日英108ページをログインせず取得し、Qiita 47本・Zenn 7本・dev.to 54本の公開APIと実ページを確認した。既刊53組のIDと初回公開日時、英語54本のcanonicalが一致した。公開と再確認の両runでテスト12件と日英の公開検証が成功した。[公開run](https://github.com/takahiro-saeki/articles/actions/runs/46355199901)／[再確認run](https://github.com/takahiro-saeki/articles/actions/runs/46378502137)／[54組の点検記録](../../../production/2026-09/scheduling/publication-check-2026-11-30.json)
+
+制作進捗表では76/90組が公開確認済み。残り14組は日本語のQiita 12本とZenn 2本。次は12/1のQiita（O23）、次のZennは12/5、最終予定は12/14。期限超過の未完了はなく、公開は予約実行で完了した。ART-54をDone、ART-1をIn Progressとして記録した。[ART-54](https://app.plane.so/hiro-work/browse/ART-54/)／[ART-1](https://app.plane.so/hiro-work/browse/ART-1/)
