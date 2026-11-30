@@ -1,15 +1,17 @@
 ---
-title: "Planeで個人開発を止めるとき、CancelledとArchiveに何を残すか"
+title: Planeで個人開発を止めるとき、CancelledとArchiveに何を残すか
 tags:
-  - Plane
+  - plane
   - 個人開発
   - タスク管理
 private: false
-updated_at: "2026-11-30T13:45:03+09:00"
+updated_at: '2026-11-30T18:37:02+09:00'
 id: 6db028e5a0368b9f4ff2
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 止めた作業を一覧から隠しても、「なぜやめたか」は残りません。Planeでは、作業を取りやめた判断と、履歴をアーカイブへ移す操作を分けて記録すると、再検討するときの根拠を保てます。
