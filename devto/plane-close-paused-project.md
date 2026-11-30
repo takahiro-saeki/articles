@@ -1,8 +1,9 @@
 ---
+devto_id: 5148808
 title: "What to record before cancelling or archiving personal work in Plane"
-published: false
+published: true
 tags: plane, projectmanagement, productivity
-canonical_url: null
+canonical_url: https://qiita.com/hiro123/items/6db028e5a0368b9f4ff2
 ---
 
 Hiding abandoned work from a list does not preserve why it was abandoned. In Plane, recording the cancellation decision separately from the archive operation keeps evidence available for a later reconsideration.

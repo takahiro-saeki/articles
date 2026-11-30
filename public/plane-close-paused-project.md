@@ -5,11 +5,11 @@ tags:
   - 個人開発
   - タスク管理
 private: false
-updated_at: null
-id: null
+updated_at: "2026-11-30T13:45:03+09:00"
+id: 6db028e5a0368b9f4ff2
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 
 止めた作業を一覧から隠しても、「なぜやめたか」は残りません。Planeでは、作業を取りやめた判断と、履歴をアーカイブへ移す操作を分けて記録すると、再検討するときの根拠を保てます。

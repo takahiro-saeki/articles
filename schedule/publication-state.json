@@ -480,6 +480,15 @@
       "devto_id": 5142448,
       "devto_url": "https://dev.to/hirodeath/separate-acceptance-criteria-from-verification-results-in-plane-work-handed-to-codex-244p",
       "verified_at": "2026-11-29T07:14:45.156Z"
+    },
+    "plane-close-paused-project": {
+      "platform": "qiita",
+      "status": "verified",
+      "canonical_url": "https://qiita.com/hiro123/items/6db028e5a0368b9f4ff2",
+      "published_at": "2026-11-30T13:45:03+09:00",
+      "devto_id": 5148808,
+      "devto_url": "https://dev.to/hirodeath/what-to-record-before-cancelling-or-archiving-personal-work-in-plane-4jge",
+      "verified_at": "2026-11-30T04:45:02.895Z"
     }
   }
 }
