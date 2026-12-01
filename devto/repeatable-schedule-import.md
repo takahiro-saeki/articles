@@ -1,8 +1,9 @@
 ---
+devto_id: 5158189
 title: "What happens when a pasted schedule import is run again?"
-published: false
+published: true
 tags: typescript, testing, dataengineering
-canonical_url: null
+canonical_url: https://qiita.com/hiro123/items/f9df7cb0183f14afb987
 ---
 
 Successfully importing pasted schedules does not establish that repeating the input is safe. Parsing, applying results to a form, and retrying persistence can each produce different outcomes.

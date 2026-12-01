@@ -5,11 +5,11 @@ tags:
   - データ移行
   - テスト
 private: false
-updated_at: null
-id: null
+updated_at: "2026-12-01T18:31:46+09:00"
+id: f9df7cb0183f14afb987
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 
 日程を貼り付けて取り込めても、同じ入力を再実行して安全とは限りません。入力の解析、フォームへの反映、保存の再試行で、それぞれ結果が変わる可能性があります。
