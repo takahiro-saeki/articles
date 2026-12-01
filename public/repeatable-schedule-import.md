@@ -1,15 +1,17 @@
 ---
-title: "日程の貼り付け取込を再実行すると何が起きるか。実コードで境界を調べる"
+title: 日程の貼り付け取込を再実行すると何が起きるか。実コードで境界を調べる
 tags:
   - TypeScript
   - データ移行
   - テスト
 private: false
-updated_at: "2026-12-01T18:31:46+09:00"
+updated_at: '2026-12-01T18:37:12+09:00'
 id: f9df7cb0183f14afb987
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 日程を貼り付けて取り込めても、同じ入力を再実行して安全とは限りません。入力の解析、フォームへの反映、保存の再試行で、それぞれ結果が変わる可能性があります。
