@@ -498,6 +498,12 @@
       "devto_id": 5158189,
       "devto_url": "https://dev.to/hirodeath/what-happens-when-a-pasted-schedule-import-is-run-again-51ef",
       "verified_at": "2026-12-01T12:34:46.382Z"
+    },
+    "web-audio-reactive-dashboard": {
+      "platform": "qiita",
+      "status": "source_verified",
+      "canonical_url": "https://qiita.com/hiro123/items/73df5e1af2661ccb7a9a",
+      "published_at": "2026-12-02T18:40:15+09:00"
     }
   }
 }
