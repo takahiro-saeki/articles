@@ -1,15 +1,17 @@
 ---
-title: "Web Audioで画面を音に反応させる。RMSと周波数ビンを実コードで確かめる"
+title: Web Audioで画面を音に反応させる。RMSと周波数ビンを実コードで確かめる
 tags:
   - WebAudioAPI
   - JavaScript
   - React
 private: false
-updated_at: "2026-12-02T18:40:15+09:00"
+updated_at: '2026-12-02T22:36:06+09:00'
 id: 73df5e1af2661ccb7a9a
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 音に反応するダッシュボードでは、全体の大きさに反応させたいのか、特定の周波数帯へ反応させたいのかで、読む値が変わります。RMSと周波数のバイト値を同じ「音量」として扱うと、動きの調整が合わなくなります。
