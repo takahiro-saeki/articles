@@ -1,8 +1,9 @@
 ---
+devto_id: 5167824
 title: "Making a dashboard react to audio: checking RMS and frequency bins in real code"
-published: false
+published: true
 tags: webaudio, javascript, react, testing
-canonical_url: null
+canonical_url: https://qiita.com/hiro123/items/73df5e1af2661ccb7a9a
 ---
 
 An audio-reactive dashboard needs different values depending on whether an element should respond to overall signal amplitude or to a particular frequency range. Treating RMS and frequency bytes as interchangeable "volume" makes those movements difficult to tune.
