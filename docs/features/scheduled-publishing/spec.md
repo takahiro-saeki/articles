@@ -2,7 +2,7 @@
 
 - 機能ID: scheduled-publishing
 - 対象: 個人リポジトリ takahiro-saeki/articles
-- 最終確認日: 2026-12-01 18:33 JST
+- 最終確認日: 2026-12-02 18:45 JST
 - 比較基準: main c393e18960b3712b655e01a646aea44aafeb2efb
 - 変更ブランチ: codex/weekly-zenn-qiita
 - Plane: [articles (ART)](https://app.plane.so/hiro-work/projects/d4c06eb2-dcab-4871-a8ff-53e3a5427398/issues/)。2026-10-08のユーザー依頼でhiro-workに作成。[運用Wiki](https://app.plane.so/hiro-work/projects/d4c06eb2-dcab-4871-a8ff-53e3a5427398/pages/3dbae505-c466-448f-9122-8611396127b4)へ同期・読み戻し確認済み。
@@ -510,3 +510,13 @@ O23「日程の貼り付け取込を再実行すると何が起きるか。実�
 18:33 JSTに照合を完了した。10/8〜12/1の55組について、日英110ページをログインせず取得し、Qiita 48本・Zenn 7本・dev.to 55本の公開APIと実ページを照合した。既刊54組は公開前から変更がなく、IDと初回公開日時も前回と一致した。復旧runのテスト12件と日英の公開検証が成功した。main `791a4fc` に公開IDとverifiedを保存済み。既刊を重複照合した際のQiita API 403はレート制限と確認し、その前に成功した同じ点検内の既刊54組の結果を採用した。[復旧run](https://github.com/takahiro-saeki/articles/actions/runs/46617346710)／[55組の点検記録](../../../production/2026-09/scheduling/publication-check-2026-12-01.json)
 
 制作進捗表では77/90組が公開確認済み。残り13組は日本語のQiita 11本とZenn 2本。次は12/2のQiita（O24）、次のZennは12/5、最終予定は12/14。期限超過の未完了はなく、ART-55をDone、ART-1をIn Progressとして記録した。[ART-55](https://app.plane.so/hiro-work/browse/ART-55/)／[ART-1](https://app.plane.so/hiro-work/browse/ART-1/)
+
+### 2026-12-02の公開点検・復旧失敗
+
+12/2分の予約runは00:56 JSTに始まり、09:00 JSTまでの待機中にキャンセルされた。公開工程は未実行。Gitに保存されたIDはなく、Qiitaの本人記事検索とdev.toの本人・公開一覧に同一記事が見つからず、実行中のrunがないことを確認した。[予約run](https://github.com/takahiro-saeki/articles/actions/runs/46685205688)
+
+対象日と dry_run=false を指定して18:39 JSTに1回再実行した。テスト12件は成功したが、公開工程のAPI呼び出しは3回とも30秒でタイムアウトした。Gitの保存工程終了後もQiita ID、dev.to ID、verifiedは未記録。[復旧run](https://github.com/takahiro-saeki/articles/actions/runs/46853191229)
+
+再実行後のQiita検索にも該当記事は出ず、本人APIの読み取りはタイムアウトした。Qiita側で投稿を受け付けたか確定できず、日英公開URL・公開日時・canonicalは未確認。dev.toの本人・公開一覧に英語版はなかった。重複を防ぐため、同日分の追加起動は保留した。
+
+制作進捗表の公開確認は77/90組。10/8〜12/1の55組は前回の公開証拠を照合し、本文・既存ID・公開日時に変更はなかった。期限超過はO24の1組。12/3のQiitaと12/5のZennの予約は有効のまま。Qiitaへの通信障害が続けば12/3分も遅れる可能性がある。[点検記録](../../../production/2026-09/scheduling/publication-check-2026-12-02.json)／[ART-56](https://app.plane.so/hiro-work/browse/ART-56/)
