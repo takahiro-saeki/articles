@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-02T09:45:28.158665+00:00",
-  "main": "eec4b96d615db2b89b594b6461bfde13aef8d22e",
+  "checked_at": "2026-12-02T13:37:44.919963+00:00",
+  "main": "675e8b2c6441bd6e22339a0a5bbf7ad0c94ad565",
   "runs": [
     {
       "url": "https://github.com/takahiro-saeki/articles/actions/runs/46685205688",
@@ -22,6 +22,14 @@
         "timeout",
         "timeout"
       ]
+    },
+    {
+      "url": "https://github.com/takahiro-saeki/articles/actions/runs/46893408473",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "created_at": "2026-12-02T13:37:05Z",
+      "completed_at": "2026-12-02T13:37:19Z",
+      "tests_passed": 12
     }
   ],
   "recovery": {
@@ -76,6 +84,17 @@
       "prior_verification": "production/2026-09/scheduling/publication-check-2026-12-01.json",
       "same_publication_ids_urls_and_dates": true,
       "same_markdown_bodies": true
+    },
+    {
+      "dates": [
+        "2026-12-02",
+        "2026-12-02"
+      ],
+      "main": "675e8b2c6441bd6e22339a0a5bbf7ad0c94ad565",
+      "checked_at": "2026-12-02T13:37:44.919963+00:00",
+      "articles": 1,
+      "prior_55_same_publication_ids_urls_and_dates": true,
+      "evidence": "unauthenticated API and article pages"
     }
   ],
   "articles": [
@@ -2522,29 +2541,142 @@
           "page_canonical_match": true
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "slug": "web-audio-reactive-dashboard",
+      "state": {
+        "platform": "qiita",
+        "status": "verified",
+        "canonical_url": "https://qiita.com/hiro123/items/73df5e1af2661ccb7a9a",
+        "published_at": "2026-12-02T18:40:15+09:00",
+        "devto_id": 5167824,
+        "devto_url": "https://dev.to/hirodeath/making-a-dashboard-react-to-audio-checking-rms-and-frequency-bins-in-real-code-4cck",
+        "verified_at": "2026-12-02T13:37:13.183Z"
+      },
+      "checks": [
+        {
+          "source": "public/web-audio-reactive-dashboard.md",
+          "page_url": "https://qiita.com/hiro123/items/73df5e1af2661ccb7a9a",
+          "page_status": 200,
+          "page_title_match": true,
+          "api_url": "https://qiita.com/api/v2/items/73df5e1af2661ccb7a9a",
+          "public_api_status": 200,
+          "api_match": true,
+          "id": "73df5e1af2661ccb7a9a",
+          "published_at": "2026-12-02T18:40:15+09:00",
+          "canonical": "https://qiita.com/hiro123/items/73df5e1af2661ccb7a9a",
+          "page_canonical_match": true
+        },
+        {
+          "source": "devto/web-audio-reactive-dashboard.md",
+          "page_url": "https://dev.to/hirodeath/making-a-dashboard-react-to-audio-checking-rms-and-frequency-bins-in-real-code-4cck",
+          "page_status": 200,
+          "page_title_match": true,
+          "api_url": "https://dev.to/api/articles/5167824",
+          "public_api_status": 200,
+          "api_match": true,
+          "id": 5167824,
+          "published_at": "2026-12-02T13:37:14Z",
+          "canonical": "https://qiita.com/hiro123/items/73df5e1af2661ccb7a9a",
+          "page_canonical_match": true
+        }
+      ]
     }
   ],
-  "unresolved": [
+  "unresolved": [],
+  "campaign": {
+    "verified": 78,
+    "total": 90,
+    "unresolved_due": 0,
+    "future_scheduled": 12,
+    "next_qiita": "2026-12-03",
+    "next_zenn": "2026-12-05",
+    "last_scheduled": "2026-12-14"
+  },
+  "resolved": [
     {
       "date": "2026-12-02",
       "article_id": "O24",
       "slug": "web-audio-reactive-dashboard",
       "ticket": "ART-56",
-      "japanese_url": null,
-      "english_url": null,
-      "canonical_url": null,
-      "published_at": null,
-      "status": "qiita_unknown_devto_unpublished",
-      "run": "https://github.com/takahiro-saeki/articles/actions/runs/46853191229"
+      "japanese_url": "https://qiita.com/hiro123/items/73df5e1af2661ccb7a9a",
+      "english_url": "https://dev.to/hirodeath/making-a-dashboard-react-to-audio-checking-rms-and-frequency-bins-in-real-code-4cck",
+      "canonical_url": "https://qiita.com/hiro123/items/73df5e1af2661ccb7a9a",
+      "published_at": "2026-12-02T18:40:15+09:00",
+      "status": "verified",
+      "run": "https://github.com/takahiro-saeki/articles/actions/runs/46853191229",
+      "previous_status": "qiita_unknown_devto_unpublished",
+      "resolved_at": "2026-12-02T13:37:44.919963+00:00",
+      "verification_run": "https://github.com/takahiro-saeki/articles/actions/runs/46893408473"
     }
   ],
-  "campaign": {
-    "verified": 77,
-    "total": 90,
-    "unresolved_due": 1,
-    "future_scheduled": 12,
-    "next_qiita": "2026-12-03",
-    "next_zenn": "2026-12-05",
-    "last_scheduled": "2026-12-14"
+  "resolution": {
+    "date": "2026-12-02",
+    "qiita_post_recovered": {
+      "checked_at": "2026-12-02T13:35:18.654123+00:00",
+      "date": "2026-12-02",
+      "title": "Web Audioで画面を音に反応させる。RMSと周波数ビンを実コードで確かめる",
+      "paths": {
+        "date": "2026-12-02",
+        "platform": "qiita",
+        "source": "public/web-audio-reactive-dashboard.md",
+        "devto": "devto/web-audio-reactive-dashboard.md"
+      },
+      "main": "e873d131b7157fc8574301e3c20b80d1aecc9a65",
+      "preexisting_qiita_id": "73df5e1af2661ccb7a9a",
+      "japanese": {
+        "id": "73df5e1af2661ccb7a9a",
+        "url": "https://qiita.com/hiro123/items/73df5e1af2661ccb7a9a",
+        "created_at": "2026-12-02T18:40:15+09:00",
+        "updated_at": "2026-12-02T18:40:15+09:00",
+        "api_url": "https://qiita.com/api/v2/items/73df5e1af2661ccb7a9a",
+        "api_matches": true,
+        "page_status": 200,
+        "page_title_matches": true,
+        "body_sha256": "2f8b3696d17770c484398d199661d0b36ee338c8d57fabb98542b2cd56e0131f"
+      },
+      "qiita_list": {
+        "platform": "qiita",
+        "account": "hiro123",
+        "own_examined": 88,
+        "public_examined": 88,
+        "own_matches": [
+          {
+            "id": "73df5e1af2661ccb7a9a",
+            "title": "Web Audioで画面を音に反応させる。RMSと周波数ビンを実コードで確かめる",
+            "url": "https://qiita.com/hiro123/items/73df5e1af2661ccb7a9a"
+          }
+        ],
+        "public_matches": [
+          {
+            "id": "73df5e1af2661ccb7a9a",
+            "title": "Web Audioで画面を音に反応させる。RMSと周波数ビンを実コードで確かめる",
+            "url": "https://qiita.com/hiro123/items/73df5e1af2661ccb7a9a"
+          }
+        ]
+      },
+      "devto_list": {
+        "platform": "devto",
+        "account": "hirodeath",
+        "own_examined": 130,
+        "public_examined": 130,
+        "own_matches": [],
+        "public_matches": []
+      }
+    },
+    "devto_before_dispatch": {
+      "platform": "devto",
+      "account": "hirodeath",
+      "own_examined": 130,
+      "public_examined": 130,
+      "own_matches": [],
+      "public_matches": []
+    },
+    "stored_existing_qiita_id_commit": "d8952641879546b907372d67c835e377ff1cc5bc",
+    "english_recovery_dispatches": 1,
+    "date_input": "2026-12-02",
+    "dry_run": false,
+    "run": "https://github.com/takahiro-saeki/articles/actions/runs/46893408473"
   }
 }

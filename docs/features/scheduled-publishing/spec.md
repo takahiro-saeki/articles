@@ -2,7 +2,7 @@
 
 - 機能ID: scheduled-publishing
 - 対象: 個人リポジトリ takahiro-saeki/articles
-- 最終確認日: 2026-12-02 18:45 JST
+- 最終確認日: 2026-12-02 22:37 JST
 - 比較基準: main c393e18960b3712b655e01a646aea44aafeb2efb
 - 変更ブランチ: codex/weekly-zenn-qiita
 - Plane: [articles (ART)](https://app.plane.so/hiro-work/projects/d4c06eb2-dcab-4871-a8ff-53e3a5427398/issues/)。2026-10-08のユーザー依頼でhiro-workに作成。[運用Wiki](https://app.plane.so/hiro-work/projects/d4c06eb2-dcab-4871-a8ff-53e3a5427398/pages/3dbae505-c466-448f-9122-8611396127b4)へ同期・読み戻し確認済み。
@@ -520,3 +520,11 @@ O23「日程の貼り付け取込を再実行すると何が起きるか。実�
 再実行後のQiita検索にも該当記事は出ず、本人APIの読み取りはタイムアウトした。Qiita側で投稿を受け付けたか確定できず、日英公開URL・公開日時・canonicalは未確認。dev.toの本人・公開一覧に英語版はなかった。重複を防ぐため、同日分の追加起動は保留した。
 
 制作進捗表の公開確認は77/90組。10/8〜12/1の55組は前回の公開証拠を照合し、本文・既存ID・公開日時に変更はなかった。期限超過はO24の1組。12/3のQiitaと12/5のZennの予約は有効のまま。Qiitaへの通信障害が続けば12/3分も遅れる可能性がある。[点検記録](../../../production/2026-09/scheduling/publication-check-2026-12-02.json)／[ART-56](https://app.plane.so/hiro-work/browse/ART-56/)
+
+### 2026-12-02の公開復旧完了
+
+22:35 JSTにQiitaの本人・公開一覧でO24を1件ずつ確認した。日本語版は先の復旧run中の18:40:15 JSTに公開されていた（ID 73df5e1af2661ccb7a9a）。認証なしのAPI・実ページを原稿と照合し、既存IDをmain d895264 に保存した。 [日本語版](https://qiita.com/hiro123/items/73df5e1af2661ccb7a9a)／[先の復旧run](https://github.com/takahiro-saeki/articles/actions/runs/46853191229)
+
+保存済みQiita IDで対象日のworkflowを1回実行した。日英とも認証なしの実ページ・APIがHTTP 200。公開APIの本文・タイトル・著者がmain 675e8b2 と一致し、英語のAPIとHTMLのcanonicalはQiitaの実公開URLに一致した。英語版は22:37:14 JSTに公開された（ID 5167824）。公開確認runのテストは12/12件成功。 [英語版](https://dev.to/hirodeath/making-a-dashboard-react-to-audio-checking-rms-and-frequency-bins-in-real-code-4cck)／[公開確認run](https://github.com/takahiro-saeki/articles/actions/runs/46893408473)
+
+公開確認は78/90組。10/8〜12/2の期日到来56組に未完了はない。残り12組はQiita 10本とZenn 2本。次は12/3のQiita、次回Zennは12/5、最終予定日は12/14。 [点検記録](../../../production/2026-09/scheduling/publication-check-2026-12-02.json)／[ART-56](https://app.plane.so/hiro-work/browse/ART-56/)
