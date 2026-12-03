@@ -2,7 +2,7 @@
 
 - 機能ID: scheduled-publishing
 - 対象: 個人リポジトリ takahiro-saeki/articles
-- 最終確認日: 2026-12-02 22:37 JST
+- 最終確認日: 2026-12-03 18:28 JST
 - 比較基準: main c393e18960b3712b655e01a646aea44aafeb2efb
 - 変更ブランチ: codex/weekly-zenn-qiita
 - Plane: [articles (ART)](https://app.plane.so/hiro-work/projects/d4c06eb2-dcab-4871-a8ff-53e3a5427398/issues/)。2026-10-08のユーザー依頼でhiro-workに作成。[運用Wiki](https://app.plane.so/hiro-work/projects/d4c06eb2-dcab-4871-a8ff-53e3a5427398/pages/3dbae505-c466-448f-9122-8611396127b4)へ同期・読み戻し確認済み。
@@ -528,3 +528,11 @@ O23「日程の貼り付け取込を再実行すると何が起きるか。実�
 保存済みQiita IDで対象日のworkflowを1回実行した。日英とも認証なしの実ページ・APIがHTTP 200。公開APIの本文・タイトル・著者がmain 675e8b2 と一致し、英語のAPIとHTMLのcanonicalはQiitaの実公開URLに一致した。英語版は22:37:14 JSTに公開された（ID 5167824）。公開確認runのテストは12/12件成功。 [英語版](https://dev.to/hirodeath/making-a-dashboard-react-to-audio-checking-rms-and-frequency-bins-in-real-code-4cck)／[公開確認run](https://github.com/takahiro-saeki/articles/actions/runs/46893408473)
 
 公開確認は78/90組。10/8〜12/2の期日到来56組に未完了はない。残り12組はQiita 10本とZenn 2本。次は12/3のQiita、次回Zennは12/5、最終予定日は12/14。 [点検記録](../../../production/2026-09/scheduling/publication-check-2026-12-02.json)／[ART-56](https://app.plane.so/hiro-work/browse/ART-56/)
+
+### 2026-12-03の公開復旧・確認
+
+12/3の予約runは03:47と06:26 JSTに開始し、いずれも09:00 JSTを待つ工程でキャンセルされた。公開工程は未実行。実行中のrunと保存済みIDがなく、Qiitaとdev.toの本人・公開一覧に同一原稿がないことを確認し、対象日と dry_run=false を指定して1回再実行した。 [予約run 1](https://github.com/takahiro-saeki/articles/actions/runs/46943926651)／[予約run 2](https://github.com/takahiro-saeki/articles/actions/runs/46974343650)
+
+T03はQiitaで18:28:19 JST、dev.toで18:28:20 JSTに公開。日英の認証なしAPI・実ページはHTTP 200。APIの本文・タイトル・著者がmain bc1f2f8 と一致し、英語のAPIとHTMLのcanonicalはQiitaの実公開URLに一致した。復旧runはテスト12件と日英公開検証に成功した。 [Qiita](https://qiita.com/hiro123/items/dcc8e7e0ce2d375adb4c)／[dev.to](https://dev.to/hirodeath/unknown-does-not-validate-an-api-response-comparing-any-assertions-and-runtime-checks-3agl)／[復旧run](https://github.com/takahiro-saeki/articles/actions/runs/47076314575)
+
+公開確認は79/90組。10/8〜12/3の期日到来57組に未完了はない。12/2までの56組は前回の公開証拠と照合し、本文・公開ID・公開日時に変更はなかった。残り11組はQiita 9本とZenn 2本。次は12/4のQiita、次回Zennは12/5、最終予定日は12/14。 [点検記録](../../../production/2026-09/scheduling/publication-check-2026-12-03.json)／[ART-57](https://app.plane.so/hiro-work/browse/ART-57/)
