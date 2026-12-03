@@ -507,6 +507,15 @@
       "devto_id": 5167824,
       "devto_url": "https://dev.to/hirodeath/making-a-dashboard-react-to-audio-checking-rms-and-frequency-bins-in-real-code-4cck",
       "verified_at": "2026-12-02T13:37:13.183Z"
+    },
+    "unknown-api-runtime-validation": {
+      "platform": "qiita",
+      "status": "verified",
+      "canonical_url": "https://qiita.com/hiro123/items/dcc8e7e0ce2d375adb4c",
+      "published_at": "2026-12-03T18:28:19+09:00",
+      "devto_id": 5174439,
+      "devto_url": "https://dev.to/hirodeath/unknown-does-not-validate-an-api-response-comparing-any-assertions-and-runtime-checks-3agl",
+      "verified_at": "2026-12-03T09:28:18.824Z"
     }
   }
 }

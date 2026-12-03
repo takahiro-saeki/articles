@@ -1,8 +1,9 @@
 ---
+devto_id: 5174439
 title: "unknown does not validate an API response: comparing any, assertions, and runtime checks"
-published: false
+published: true
 tags: typescript, api, testing
-canonical_url: null
+canonical_url: https://qiita.com/hiro123/items/dcc8e7e0ce2d375adb4c
 ---
 
 Receiving an external API response as unknown lets the compiler stop property access that has not been checked. The type itself does not validate the shape of JSON at runtime.

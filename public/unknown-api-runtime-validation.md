@@ -5,11 +5,11 @@ tags:
   - API
   - テスト
 private: false
-updated_at: null
-id: null
+updated_at: "2026-12-03T18:28:19+09:00"
+id: dcc8e7e0ce2d375adb4c
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 
 外部APIの応答をunknownで受けると、検査せずにプロパティを読むコードをコンパイラが止めます。ただし、unknownという型がJSONの形を実行時に検証するわけではありません。
