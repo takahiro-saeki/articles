@@ -2,7 +2,7 @@
 
 - 機能ID: scheduled-publishing
 - 対象: 個人リポジトリ takahiro-saeki/articles
-- 最終確認日: 2026-12-03 18:28 JST
+- 最終確認日: 2026-12-04 18:28 JST
 - 比較基準: main c393e18960b3712b655e01a646aea44aafeb2efb
 - 変更ブランチ: codex/weekly-zenn-qiita
 - Plane: [articles (ART)](https://app.plane.so/hiro-work/projects/d4c06eb2-dcab-4871-a8ff-53e3a5427398/issues/)。2026-10-08のユーザー依頼でhiro-workに作成。[運用Wiki](https://app.plane.so/hiro-work/projects/d4c06eb2-dcab-4871-a8ff-53e3a5427398/pages/3dbae505-c466-448f-9122-8611396127b4)へ同期・読み戻し確認済み。
@@ -536,3 +536,11 @@ O23「日程の貼り付け取込を再実行すると何が起きるか。実�
 T03はQiitaで18:28:19 JST、dev.toで18:28:20 JSTに公開。日英の認証なしAPI・実ページはHTTP 200。APIの本文・タイトル・著者がmain bc1f2f8 と一致し、英語のAPIとHTMLのcanonicalはQiitaの実公開URLに一致した。復旧runはテスト12件と日英公開検証に成功した。 [Qiita](https://qiita.com/hiro123/items/dcc8e7e0ce2d375adb4c)／[dev.to](https://dev.to/hirodeath/unknown-does-not-validate-an-api-response-comparing-any-assertions-and-runtime-checks-3agl)／[復旧run](https://github.com/takahiro-saeki/articles/actions/runs/47076314575)
 
 公開確認は79/90組。10/8〜12/3の期日到来57組に未完了はない。12/2までの56組は前回の公開証拠と照合し、本文・公開ID・公開日時に変更はなかった。残り11組はQiita 9本とZenn 2本。次は12/4のQiita、次回Zennは12/5、最終予定日は12/14。 [点検記録](../../../production/2026-09/scheduling/publication-check-2026-12-03.json)／[ART-57](https://app.plane.so/hiro-work/browse/ART-57/)
+
+### 2026-12-04の公開確認
+
+T26は09:59 JST開始の予約runで公開された。Qiitaは09:59:25 JST、dev.toは09:59:27 JST公開。先行する予約runはキャンセルされており、点検からの追加実行は0回。 [Qiita](https://qiita.com/hiro123/items/08005cf88821e35ec5df)／[dev.to](https://dev.to/hirodeath/choose-between-expo-securestore-and-asyncstorage-by-secrecy-and-recovery-needs-1h9n)／[予約run](https://github.com/takahiro-saeki/articles/actions/runs/47239852828)
+
+2026-12-04 18:28 JSTに認証なしの日英実ページ・APIを取得し、両方でHTTP 200を確認した。APIの本文・タイトル・著者がmain 1cef380 と一致し、英語のAPIとHTMLのcanonicalはQiitaの実公開URLに一致した。予約runのテストは12/12件成功。
+
+公開確認済み80/90組。10/8〜12/4の期日到来58組に未完了はない。12/3までの57組は前回の証拠と照合し、本文、既存ID、公開日時に変更はなかった。残り10組はQiita 8本とZenn 2本。次回Zennは12/5、最終予定日は12/14。 [点検記録](../../../production/2026-09/scheduling/publication-check-2026-12-04.json)／[ART-58](https://app.plane.so/hiro-work/browse/ART-58/)
