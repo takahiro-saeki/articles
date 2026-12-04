@@ -516,6 +516,15 @@
       "devto_id": 5174439,
       "devto_url": "https://dev.to/hirodeath/unknown-does-not-validate-an-api-response-comparing-any-assertions-and-runtime-checks-3agl",
       "verified_at": "2026-12-03T09:28:18.824Z"
+    },
+    "expo-securestore-asyncstorage-boundary": {
+      "platform": "qiita",
+      "status": "verified",
+      "canonical_url": "https://qiita.com/hiro123/items/08005cf88821e35ec5df",
+      "published_at": "2026-12-04T09:59:25+09:00",
+      "devto_id": 5179473,
+      "devto_url": "https://dev.to/hirodeath/choose-between-expo-securestore-and-asyncstorage-by-secrecy-and-recovery-needs-1h9n",
+      "verified_at": "2026-12-04T00:59:25.395Z"
     }
   }
 }

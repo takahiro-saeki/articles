@@ -1,8 +1,9 @@
 ---
+devto_id: 5179473
 title: "Choose between Expo SecureStore and AsyncStorage by secrecy and recovery needs"
-published: false
+published: true
 tags: expo, reactnative, storage
-canonical_url: null
+canonical_url: https://qiita.com/hiro123/items/08005cf88821e35ec5df
 ---
 
 Choosing storage requires separate decisions about confidentiality and recovery. Saving a value in SecureStore does not guarantee that it will remain retrievable through reinstallation or a move to another device.

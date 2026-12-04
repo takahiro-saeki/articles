@@ -206,7 +206,7 @@
 - T23: [Next.jsのEdgeとNode.jsを同じ処理で比べる。build成功と実行成功は分けて確認する](public/nextjs-edge-node-runtime.md) / [English](devto/nextjs-edge-node-runtime.md)（制作完成・Qiita・予定2026-11-08・公開確認済み（2026-11-08））
 - T24: [NEXT_PUBLICは起動時に変わるか。同じNext.js buildを別の環境変数で動かして確認する](public/next-public-build-runtime-env.md) / [English](devto/next-public-build-runtime-env.md)（制作完成・Qiita・予定2026-11-09・公開確認済み（2026-11-09））
 - T25: [Next.jsのImageはどの画像を取得するか。src・srcset・currentSrcを実ブラウザーで比べる](public/next-image-html-network.md) / [English](devto/next-image-html-network.md)（制作完成・Qiita・予定2026-11-10・公開確認済み（2026-11-10））
-- T26: [Expo SecureStoreとAsyncStorageを、秘密情報と復旧方法から使い分ける](public/expo-securestore-asyncstorage-boundary.md) / [English](devto/expo-securestore-asyncstorage-boundary.md)（制作完成・Qiita・予定2026-12-04・予約済み）
+- T26: [Expo SecureStoreとAsyncStorageを、秘密情報と復旧方法から使い分ける](public/expo-securestore-asyncstorage-boundary.md) / [English](devto/expo-securestore-asyncstorage-boundary.md)（制作完成・Qiita・予定2026-12-04・公開確認済み（2026-12-04））
 - T27: [Expo Push Token・FCM Token・APNs Tokenは、送信先のAPIから区別する](public/expo-fcm-apns-token-routing.md) / [English](devto/expo-fcm-apns-token-routing.md)（制作完成・Qiita・予定2026-12-06・予約済み）
 - T28: [Push Tokenはユーザー単位では足りない。登録と解除を端末単位にする設計](articles/expo-push-token-device-ownership.md) / [English](devto/expo-push-token-device-ownership.md)（制作完成・Zenn・予定2026-09-14・公開確認済み（2026-10-08））
 - T29: [Expo Routerの初期URLとurlイベントを、同じ到着待ちとして扱わない](public/expo-router-initial-url-timing.md) / [English](devto/expo-router-initial-url-timing.md)（制作完成・Qiita・予定2026-12-09・予約済み）
