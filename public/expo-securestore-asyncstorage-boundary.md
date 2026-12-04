@@ -1,16 +1,18 @@
 ---
-title: "Expo SecureStoreとAsyncStorageを、秘密情報と復旧方法から使い分ける"
+title: Expo SecureStoreとAsyncStorageを、秘密情報と復旧方法から使い分ける
 tags:
-  - Expo
-  - ReactNative
+  - expo
+  - reactnative
   - SecureStore
   - AsyncStorage
 private: false
-updated_at: "2026-12-04T09:59:25+09:00"
+updated_at: '2026-12-04T18:30:20+09:00'
 id: 08005cf88821e35ec5df
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 保存先を選ぶときは、「秘密にする必要があるか」と「読めなくなったらどう戻すか」を別々に決めます。SecureStoreへ保存したことは、再インストールや端末移行を含めて必ず取り出せるという保証にはなりません。
