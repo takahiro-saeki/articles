@@ -2,7 +2,7 @@
 
 - 機能ID: scheduled-publishing
 - 対象: 個人リポジトリ takahiro-saeki/articles
-- 最終確認日: 2026-12-04 18:28 JST
+- 最終確認日: 2026-12-05 18:28 JST
 - 比較基準: main c393e18960b3712b655e01a646aea44aafeb2efb
 - 変更ブランチ: codex/weekly-zenn-qiita
 - Plane: [articles (ART)](https://app.plane.so/hiro-work/projects/d4c06eb2-dcab-4871-a8ff-53e3a5427398/issues/)。2026-10-08のユーザー依頼でhiro-workに作成。[運用Wiki](https://app.plane.so/hiro-work/projects/d4c06eb2-dcab-4871-a8ff-53e3a5427398/pages/3dbae505-c466-448f-9122-8611396127b4)へ同期・読み戻し確認済み。
@@ -51,7 +51,7 @@ GitHub Actionsの予約実行には遅延があるため09:00は目標時刻で�
 
 - 実装: main反映済み（初回2ecfa9a、結果反映2a88b12、待機ジョブのcheckout修正1827ba3）。再実行37710179409でメタデータ保存まで確認。
 - 検証: publisherの12ケース、90組dry-run、180本文・タイトル不変、frontmatter・canonical・タグ数・コードフェンス・重複・予約日を照合。
-- 配信: 予約workflowはactive。10/8のQiita公開と既存英語版canonical更新をworkflowの公開API照合とログアウト状態のブラウザで確認済み。週1回のZennは10/17・10/24・10/31・11/7・11/14・11/21・11/28の公開を確認し、次回は12/5。以後の予定分は未実行。
+- 配信: 予約workflowはactive。10/8のQiita公開と既存英語版canonical更新をworkflowの公開API照合とログアウト状態のブラウザで確認済み。週1回のZennは10/17・10/24・10/31・11/7・11/14・11/21・11/28・12/5の公開を確認し、次回は12/12。以後の予定分は未実行。
 - Webアプリ画面・iOS・Android・Cloudflare構成: 対象外。
 - 検証結果・実公開URL: [移行記録](../../../production/2026-09/scheduling/weekly-zenn/README.md)。
 
@@ -544,3 +544,11 @@ T26は09:59 JST開始の予約runで公開された。Qiitaは09:59:25 JST、dev
 2026-12-04 18:28 JSTに認証なしの日英実ページ・APIを取得し、両方でHTTP 200を確認した。APIの本文・タイトル・著者がmain 1cef380 と一致し、英語のAPIとHTMLのcanonicalはQiitaの実公開URLに一致した。予約runのテストは12/12件成功。
 
 公開確認済み80/90組。10/8〜12/4の期日到来58組に未完了はない。12/3までの57組は前回の証拠と照合し、本文、既存ID、公開日時に変更はなかった。残り10組はQiita 8本とZenn 2本。次回Zennは12/5、最終予定日は12/14。 [点検記録](../../../production/2026-09/scheduling/publication-check-2026-12-04.json)／[ART-58](https://app.plane.so/hiro-work/browse/ART-58/)
+
+### 2026-12-05の公開確認
+
+T21は13:53 JST開始の予約runで公開された。Zennは13:53:40 JST、dev.toは13:54:07 JST公開。16:35 JST開始の予約runでも同じ公開URLを確認した。点検からの追加実行は0回。 [Zenn](https://zenn.dev/hirodeath/articles/nextjs-cache-response-experiment)／[dev.to](https://dev.to/hirodeath/distinguishing-nextjs-16-caches-with-responses-and-origin-request-counts-33nf)／[公開run](https://github.com/takahiro-saeki/articles/actions/runs/47480995419)／[再確認run](https://github.com/takahiro-saeki/articles/actions/runs/47494775197)
+
+2026-12-05 18:28 JSTに認証なしの日英実ページとAPIがHTTP 200を返すことを確認した。Zennのタイトル、著者、公開日時、本文冒頭と英語版のタイトル、著者、本文を照合した。英語版のAPIとHTMLのcanonicalはZennの実公開URLに一致した。予約runはそれぞれテスト12件に成功した。
+
+公開確認済み81/90組。10/8〜12/5の期日到来59組に未完了はない。12/4までの58組は前回の証拠と本文、公開ID、公開日時が一致した。残り9組はQiita 8本とZenn 1本。次は12/6のQiita、次回Zennは12/12、最終予定日は12/14。 [点検記録](../../../production/2026-09/scheduling/publication-check-2026-12-05.json)／[ART-59](https://app.plane.so/hiro-work/browse/ART-59/)
