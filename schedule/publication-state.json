@@ -1,7 +1,7 @@
 {
   "last_zenn_publication": {
-    "slug": "rsc-client-boundary-bundle",
-    "published_at": "2026-11-28T14:11:32.918+09:00"
+    "slug": "nextjs-cache-response-experiment",
+    "published_at": "2026-12-05T13:53:40.113+09:00"
   },
   "articles": {
     "node-esm-commonjs-boundaries": {
@@ -528,8 +528,12 @@
     },
     "nextjs-cache-response-experiment": {
       "platform": "zenn",
-      "status": "awaiting_deployment",
-      "requested_at": "2026-12-05T04:53:35.104Z"
+      "status": "verified",
+      "canonical_url": "https://zenn.dev/hirodeath/articles/nextjs-cache-response-experiment",
+      "published_at": "2026-12-05T13:53:40.113+09:00",
+      "devto_id": 5188207,
+      "devto_url": "https://dev.to/hirodeath/distinguishing-nextjs-16-caches-with-responses-and-origin-request-counts-33nf",
+      "verified_at": "2026-12-05T04:54:06.861Z"
     }
   }
 }

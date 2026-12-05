@@ -1,9 +1,10 @@
 ---
+devto_id: 5188207
 title: "Distinguishing Next.js 16 caches with responses and origin request counts"
-published: false
+published: true
 description: "A production experiment separates render memoization, cached data, prerendered routes, and browser navigation reuse."
 tags: [nextjs, react, caching, webdev]
-canonical_url: "https://zenn.dev/hirodeath/articles/nextjs-cache-response-experiment"
+canonical_url: https://zenn.dev/hirodeath/articles/nextjs-cache-response-experiment
 ---
 
 When reopening a screen produces the same value, which cache is responsible? The application might reuse a fetch result or a route's output. Going back in the browser might not request the page from the server at all.
