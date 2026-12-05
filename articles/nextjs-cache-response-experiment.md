@@ -3,7 +3,7 @@ title: "Next.js 16のキャッシュを、レスポンスと取得回数で見�
 emoji: "🗂️"
 type: "tech"
 topics: ["nextjs", "react", "cache", "frontend"]
-published: false
+published: true
 ---
 
 画面を開き直しても同じ値が出るとき、どのキャッシュが効いているのでしょうか。`fetch`の結果を再利用している場合も、ページの出力を再利用している場合もあります。ブラウザの戻る操作では、サーバーへ取りに行っていない可能性もあります。

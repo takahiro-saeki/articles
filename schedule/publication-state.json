@@ -525,6 +525,11 @@
       "devto_id": 5179473,
       "devto_url": "https://dev.to/hirodeath/choose-between-expo-securestore-and-asyncstorage-by-secrecy-and-recovery-needs-1h9n",
       "verified_at": "2026-12-04T11:48:19.990Z"
+    },
+    "nextjs-cache-response-experiment": {
+      "platform": "zenn",
+      "status": "awaiting_deployment",
+      "requested_at": "2026-12-05T04:53:35.104Z"
     }
   }
 }
