@@ -6,11 +6,11 @@ tags:
   - Firebase
   - APNs
 private: false
-updated_at: null
-id: null
+updated_at: "2026-12-06T13:30:44+09:00"
+id: e681d925e1061df3e6ee
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 
 Push Tokenを保存するときは、文字列だけでなく、それを受け付ける送信サービスを把握します。Expo Push TokenをAPNsへ渡したり、APNs TokenをExpo Push APIの宛先へ置いたりしても、同じ端末を指す別名としては扱えません。

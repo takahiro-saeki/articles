@@ -1,8 +1,9 @@
 ---
+devto_id: 5195583
 title: "Distinguish Expo, FCM, and APNs tokens by the API that accepts them"
-published: false
+published: true
 tags: expo, firebase, notifications, typescript
-canonical_url: null
+canonical_url: https://qiita.com/hiro123/items/e681d925e1061df3e6ee
 ---
 
 When storing a push token, identify the service that accepts it as well as the string itself. An Expo Push Token passed to APNs, or an APNs token placed in an Expo Push API destination, is not interchangeable with the identifier expected by that service.
