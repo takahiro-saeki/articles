@@ -1,16 +1,18 @@
 ---
-title: "Expo Push Token・FCM Token・APNs Tokenは、送信先のAPIから区別する"
+title: Expo Push Token・FCM Token・APNs Tokenは、送信先のAPIから区別する
 tags:
-  - Expo
+  - expo
   - Push通知
   - Firebase
-  - APNs
+  - APNS
 private: false
-updated_at: "2026-12-06T13:30:44+09:00"
+updated_at: '2026-12-06T18:29:28+09:00'
 id: e681d925e1061df3e6ee
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 Push Tokenを保存するときは、文字列だけでなく、それを受け付ける送信サービスを把握します。Expo Push TokenをAPNsへ渡したり、APNs TokenをExpo Push APIの宛先へ置いたりしても、同じ端末を指す別名としては扱えません。
