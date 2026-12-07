@@ -1,16 +1,18 @@
 ---
-title: "Universal LinksのAASAは200だけでは足りない。開発版のappIDとパスを照合する"
+title: Universal LinksのAASAは200だけでは足りない。開発版のappIDとパスを照合する
 tags:
   - iOS
   - UniversalLinks
-  - Expo
-  - デバッグ
+  - expo
+  - debug
 private: false
-updated_at: "2026-12-07T13:51:49+09:00"
+updated_at: '2026-12-07T18:36:37+09:00'
 id: d2770ae630290a9dad8e
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 AASAが200でJSONを返していても、そのアプリが対象とは限りません。HTTP応答、アプリ識別子、対象パス、端末が参照している関連付けを順に確認します。
