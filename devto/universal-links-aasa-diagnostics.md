@@ -1,8 +1,9 @@
 ---
+devto_id: 5202282
 title: "An AASA 200 response is not enough: compare the development app ID and URL paths"
-published: false
+published: true
 tags: ios, expo, debugging
-canonical_url: null
+canonical_url: https://qiita.com/hiro123/items/d2770ae630290a9dad8e
 ---
 
 An AASA endpoint can return JSON with HTTP 200 without listing the app you want. Check the HTTP response, application identifier, matching path, and association used by the device in that order.

@@ -6,11 +6,11 @@ tags:
   - Expo
   - デバッグ
 private: false
-updated_at: null
-id: null
+updated_at: "2026-12-07T13:51:49+09:00"
+id: d2770ae630290a9dad8e
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 
 AASAが200でJSONを返していても、そのアプリが対象とは限りません。HTTP応答、アプリ識別子、対象パス、端末が参照している関連付けを順に確認します。

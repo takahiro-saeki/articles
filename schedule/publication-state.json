@@ -543,6 +543,15 @@
       "devto_id": 5195583,
       "devto_url": "https://dev.to/hirodeath/distinguish-expo-fcm-and-apns-tokens-by-the-api-that-accepts-them-18oh",
       "verified_at": "2026-12-06T07:21:56.705Z"
+    },
+    "universal-links-aasa-diagnostics": {
+      "platform": "qiita",
+      "status": "verified",
+      "canonical_url": "https://qiita.com/hiro123/items/d2770ae630290a9dad8e",
+      "published_at": "2026-12-07T13:51:49+09:00",
+      "devto_id": 5202282,
+      "devto_url": "https://dev.to/hirodeath/an-aasa-200-response-is-not-enough-compare-the-development-app-id-and-url-paths-58fa",
+      "verified_at": "2026-12-07T04:51:48.797Z"
     }
   }
 }
