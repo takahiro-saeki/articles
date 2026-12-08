@@ -1,16 +1,18 @@
 ---
-title: "EAS Build・Submit・Updateの違いを、成功後にできるものから確認する"
+title: EAS Build・Submit・Updateの違いを、成功後にできるものから確認する
 tags:
-  - Expo
+  - expo
   - EAS
-  - ReactNative
+  - reactnative
   - リリース
 private: false
-updated_at: "2026-12-08T17:48:25+09:00"
+updated_at: '2026-12-08T18:36:50+09:00'
 id: c89a5579e45e6a71627a
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 EASの処理が成功しても、どの段階が終わったかはコマンドによって違います。Buildはアプリのバイナリを作り、Submitはそのバイナリをストア側へ送り、Updateは対応するインストール済みアプリへ配るJavaScriptやアセットを公開します。
