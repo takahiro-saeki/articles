@@ -1,8 +1,9 @@
 ---
+devto_id: 5212740
 title: "Distinguish EAS Build, Submit, and Update by what exists after success"
-published: false
+published: true
 tags: expo, reactnative, deployment
-canonical_url: null
+canonical_url: https://qiita.com/hiro123/items/c89a5579e45e6a71627a
 ---
 
 A successful EAS operation means different things depending on the command. Build creates an app binary, Submit sends a binary to a store, and Update publishes JavaScript and assets for compatible installed apps.

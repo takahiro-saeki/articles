@@ -552,6 +552,15 @@
       "devto_id": 5202282,
       "devto_url": "https://dev.to/hirodeath/an-aasa-200-response-is-not-enough-compare-the-development-app-id-and-url-paths-58fa",
       "verified_at": "2026-12-07T07:56:24.729Z"
+    },
+    "eas-build-submit-update-artifacts": {
+      "platform": "qiita",
+      "status": "verified",
+      "canonical_url": "https://qiita.com/hiro123/items/c89a5579e45e6a71627a",
+      "published_at": "2026-12-08T17:48:25+09:00",
+      "devto_id": 5212740,
+      "devto_url": "https://dev.to/hirodeath/distinguish-eas-build-submit-and-update-by-what-exists-after-success-1fcm",
+      "verified_at": "2026-12-08T08:48:25.218Z"
     }
   }
 }

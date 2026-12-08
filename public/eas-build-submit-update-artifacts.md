@@ -6,11 +6,11 @@ tags:
   - ReactNative
   - リリース
 private: false
-updated_at: null
-id: null
+updated_at: "2026-12-08T17:48:25+09:00"
+id: c89a5579e45e6a71627a
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 
 EASの処理が成功しても、どの段階が終わったかはコマンドによって違います。Buildはアプリのバイナリを作り、Submitはそのバイナリをストア側へ送り、Updateは対応するインストール済みアプリへ配るJavaScriptやアセットを公開します。
