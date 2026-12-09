@@ -1,9 +1,10 @@
 ---
+devto_id: 5220839
 title: "Expo Router initial URLs and runtime URL events follow different paths"
-published: false
+published: true
 description: "Expo Router initial URLs and runtime URL events follow different paths"
 tags: expo, reactnative, javascript, testing
-canonical_url: null
+canonical_url: https://qiita.com/hiro123/items/6f37cff4865b19f17f73
 ---
 
 When investigating navigation during Expo Router startup, record the initial URL result separately from later URL events. Check the initial wait and the later event subscription separately.

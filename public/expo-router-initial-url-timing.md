@@ -6,11 +6,11 @@ tags:
   - ExpoRouter
   - DeepLink
 private: false
-updated_at: null
-id: null
+updated_at: "2026-12-09T17:11:41+09:00"
+id: 6f37cff4865b19f17f73
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 
 Expo Routerで起動直後の遷移を調べるときは、初期URLの取得結果と、起動後のurlイベントを別々に記録します。初期URLを待つ時間と、起動後のイベント購読は別々に確認する必要があります。

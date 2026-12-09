@@ -561,6 +561,15 @@
       "devto_id": 5212740,
       "devto_url": "https://dev.to/hirodeath/distinguish-eas-build-submit-and-update-by-what-exists-after-success-1fcm",
       "verified_at": "2026-12-08T10:51:28.664Z"
+    },
+    "expo-router-initial-url-timing": {
+      "platform": "qiita",
+      "status": "verified",
+      "canonical_url": "https://qiita.com/hiro123/items/6f37cff4865b19f17f73",
+      "published_at": "2026-12-09T17:11:41+09:00",
+      "devto_id": 5220839,
+      "devto_url": "https://dev.to/hirodeath/expo-router-initial-urls-and-runtime-url-events-follow-different-paths-4ma6",
+      "verified_at": "2026-12-09T08:11:40.792Z"
     }
   }
 }

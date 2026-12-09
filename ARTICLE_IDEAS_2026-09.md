@@ -209,7 +209,7 @@
 - T26: [Expo SecureStoreとAsyncStorageを、秘密情報と復旧方法から使い分ける](public/expo-securestore-asyncstorage-boundary.md) / [English](devto/expo-securestore-asyncstorage-boundary.md)（制作完成・Qiita・予定2026-12-04・公開確認済み（2026-12-04））
 - T27: [Expo Push Token・FCM Token・APNs Tokenは、送信先のAPIから区別する](public/expo-fcm-apns-token-routing.md) / [English](devto/expo-fcm-apns-token-routing.md)（制作完成・Qiita・予定2026-12-06・公開確認済み（2026-12-06））
 - T28: [Push Tokenはユーザー単位では足りない。登録と解除を端末単位にする設計](articles/expo-push-token-device-ownership.md) / [English](devto/expo-push-token-device-ownership.md)（制作完成・Zenn・予定2026-09-14・公開確認済み（2026-10-08））
-- T29: [Expo Routerの初期URLとurlイベントを、同じ到着待ちとして扱わない](public/expo-router-initial-url-timing.md) / [English](devto/expo-router-initial-url-timing.md)（制作完成・Qiita・予定2026-12-09・予約済み）
+- T29: [Expo Routerの初期URLとurlイベントを、同じ到着待ちとして扱わない](public/expo-router-initial-url-timing.md) / [English](devto/expo-router-initial-url-timing.md)（制作完成・Qiita・予定2026-12-09・公開確認済み（2026-12-09））
 - T30: [Universal LinksのAASAは200だけでは足りない。開発版のappIDとパスを照合する](public/universal-links-aasa-diagnostics.md) / [English](devto/universal-links-aasa-diagnostics.md)（制作完成・Qiita・予定2026-12-07・公開確認済み（2026-12-07））
 - T31: [AndroidのSafe Areaがずれたら、Insetsを適用しているコンポーネントから調べる](public/android-edge-to-edge-insets.md) / [English](devto/android-edge-to-edge-insets.md)（制作完成・Qiita・予定2026-09-15・公開確認済み（2026-10-08））
 - T32: [AppStateのinactiveとbackgroundを、同じ復帰イベントとして扱わない](public/expo-appstate-platform-events.md) / [English](devto/expo-appstate-platform-events.md)（制作完成・Qiita・予定2026-12-10・予約済み）
