@@ -1,16 +1,18 @@
 ---
-title: "AppStateのinactiveとbackgroundを、同じ復帰イベントとして扱わない"
+title: AppStateのinactiveとbackgroundを、同じ復帰イベントとして扱わない
 tags:
-  - ReactNative
-  - Expo
+  - reactnative
+  - expo
   - iOS
   - Android
 private: false
-updated_at: "2026-12-10T18:35:56+09:00"
+updated_at: '2026-12-10T18:38:05+09:00'
 id: 57d62e31222ed4a05a80
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 AppStateで復帰時の処理を書くなら、changeが返す状態と、Androidのfocus・blurイベントを分けて扱います。通知ドロワーを開いたことが、そのままbackgroundへの遷移になるわけではありません。
