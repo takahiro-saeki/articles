@@ -2,7 +2,7 @@
 
 - 機能ID: scheduled-publishing
 - 対象: 個人リポジトリ takahiro-saeki/articles
-- 最終確認日: 2026-12-09 18:36 JST
+- 最終確認日: 2026-12-10 18:37 JST
 - 比較基準: main c393e18960b3712b655e01a646aea44aafeb2efb
 - 変更ブランチ: codex/weekly-zenn-qiita
 - Plane: [articles (ART)](https://app.plane.so/hiro-work/projects/d4c06eb2-dcab-4871-a8ff-53e3a5427398/issues/)。2026-10-08のユーザー依頼でhiro-workに作成。[運用Wiki](https://app.plane.so/hiro-work/projects/d4c06eb2-dcab-4871-a8ff-53e3a5427398/pages/3dbae505-c466-448f-9122-8611396127b4)へ同期・読み戻し確認済み。
@@ -584,3 +584,11 @@ T29は17:11 JST開始の予約runで公開された。Qiitaは17:11:41 JST、dev
 2026-12-09 18:36 JSTに認証なしの日英実ページと公開APIでHTTP 200を確認した。APIの本文、タイトル、著者がmain 420cec6 と一致し、英語版のAPIとHTMLのcanonicalはQiitaの実公開URLに一致した。予約runでテスト12件が成功し、両言語の公開検証が完了した。
 
 公開確認済み85/90組。10/8〜12/9の期日到来63組に未完了はない。12/8までの62組は前回の証拠と本文、既存ID、公開日時が一致した。残り5組はQiita 4本とZenn 1本。次回Zennは12/12、最終予定日は12/14。 [点検記録](../../../production/2026-09/scheduling/publication-check-2026-12-09.json)／[ART-63](https://app.plane.so/hiro-work/browse/ART-63/)
+
+### 2026-12-10の公開確認
+
+18:34 JSTの点検時点でT32の予約runが未開始だった。公開先の両アカウントとGitの保存済みIDを確認し、18:35 JSTに12/10分の公開を1回実行した。Qiitaは18:35:56 JST、dev.toは18:35:57 JST公開。 [Qiita](https://qiita.com/hiro123/items/57d62e31222ed4a05a80)／[dev.to](https://dev.to/hirodeath/react-native-appstate-inactive-background-and-focus-are-different-signals-3k7m)／[公開run](https://github.com/takahiro-saeki/articles/actions/runs/48516163072)
+
+2026-12-10 18:37 JSTに認証なしの日英実ページと公開APIでHTTP 200を確認した。APIの本文、タイトル、著者がmain a56fd44 と一致し、英語版のAPIとHTMLのcanonicalはQiitaの実公開URLに一致した。手動runでテスト12件が成功し、両言語の公開検証が完了した。
+
+公開確認済み86/90組。10/8〜12/10の期日到来64組に未完了はない。12/9までの63組は前回の証拠と本文、既存ID、公開日時が一致した。残り4組はQiita 3本とZenn 1本。次回Zennは12/12、最終予定日は12/14。 [点検記録](../../../production/2026-09/scheduling/publication-check-2026-12-10.json)／[ART-64](https://app.plane.so/hiro-work/browse/ART-64/)
