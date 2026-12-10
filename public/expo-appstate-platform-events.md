@@ -6,11 +6,11 @@ tags:
   - iOS
   - Android
 private: false
-updated_at: null
-id: null
+updated_at: "2026-12-10T18:35:56+09:00"
+id: 57d62e31222ed4a05a80
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 
 AppStateで復帰時の処理を書くなら、changeが返す状態と、Androidのfocus・blurイベントを分けて扱います。通知ドロワーを開いたことが、そのままbackgroundへの遷移になるわけではありません。

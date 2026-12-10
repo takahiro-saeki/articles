@@ -212,7 +212,7 @@
 - T29: [Expo Routerの初期URLとurlイベントを、同じ到着待ちとして扱わない](public/expo-router-initial-url-timing.md) / [English](devto/expo-router-initial-url-timing.md)（制作完成・Qiita・予定2026-12-09・公開確認済み（2026-12-09））
 - T30: [Universal LinksのAASAは200だけでは足りない。開発版のappIDとパスを照合する](public/universal-links-aasa-diagnostics.md) / [English](devto/universal-links-aasa-diagnostics.md)（制作完成・Qiita・予定2026-12-07・公開確認済み（2026-12-07））
 - T31: [AndroidのSafe Areaがずれたら、Insetsを適用しているコンポーネントから調べる](public/android-edge-to-edge-insets.md) / [English](devto/android-edge-to-edge-insets.md)（制作完成・Qiita・予定2026-09-15・公開確認済み（2026-10-08））
-- T32: [AppStateのinactiveとbackgroundを、同じ復帰イベントとして扱わない](public/expo-appstate-platform-events.md) / [English](devto/expo-appstate-platform-events.md)（制作完成・Qiita・予定2026-12-10・予約済み）
+- T32: [AppStateのinactiveとbackgroundを、同じ復帰イベントとして扱わない](public/expo-appstate-platform-events.md) / [English](devto/expo-appstate-platform-events.md)（制作完成・Qiita・予定2026-12-10・公開確認済み（2026-12-10））
 - T33: [EAS Build・Submit・Updateの違いを、成功後にできるものから確認する](public/eas-build-submit-update-artifacts.md) / [English](devto/eas-build-submit-update-artifacts.md)（制作完成・Qiita・予定2026-12-08・公開確認済み（2026-12-08））
 - T34: [EAS Updateのerror recoveryは何を戻すか。iOSの復旧処理を7条件で確認する](articles/eas-update-error-recovery-boundary.md) / [English](devto/eas-update-error-recovery-boundary.md)（制作完成・Zenn・予定2026-12-12・予約済み）
 - T35: [SplashScreenを閉じる条件を、フォント読み込みから画面の準備完了へ広げる](public/expo-splash-screen-startup-race.md) / [English](devto/expo-splash-screen-startup-race.md)（制作完成・Qiita・予定2026-12-11・予約済み）

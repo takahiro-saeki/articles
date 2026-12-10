@@ -570,6 +570,15 @@
       "devto_id": 5220839,
       "devto_url": "https://dev.to/hirodeath/expo-router-initial-urls-and-runtime-url-events-follow-different-paths-4ma6",
       "verified_at": "2026-12-09T11:08:56.589Z"
+    },
+    "expo-appstate-platform-events": {
+      "platform": "qiita",
+      "status": "verified",
+      "canonical_url": "https://qiita.com/hiro123/items/57d62e31222ed4a05a80",
+      "published_at": "2026-12-10T18:35:56+09:00",
+      "devto_id": 5230161,
+      "devto_url": "https://dev.to/hirodeath/react-native-appstate-inactive-background-and-focus-are-different-signals-3k7m",
+      "verified_at": "2026-12-10T09:35:56.463Z"
     }
   }
 }

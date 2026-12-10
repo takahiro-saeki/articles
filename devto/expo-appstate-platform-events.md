@@ -1,9 +1,10 @@
 ---
+devto_id: 5230161
 title: "React Native AppState: inactive, background, and focus are different signals"
-published: false
+published: true
 description: "React Native AppState: inactive, background, and focus are different signals"
 tags: reactnative, expo, javascript, testing
-canonical_url: null
+canonical_url: https://qiita.com/hiro123/items/57d62e31222ed4a05a80
 ---
 
 When writing work that runs as an application returns, distinguish the state reported by change from Android's focus and blur events. Opening the notification drawer does not necessarily put the application into background.
