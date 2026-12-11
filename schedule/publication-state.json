@@ -579,6 +579,15 @@
       "devto_id": 5230161,
       "devto_url": "https://dev.to/hirodeath/react-native-appstate-inactive-background-and-focus-are-different-signals-3k7m",
       "verified_at": "2026-12-10T14:20:47.793Z"
+    },
+    "expo-splash-screen-startup-race": {
+      "platform": "qiita",
+      "status": "verified",
+      "canonical_url": "https://qiita.com/hiro123/items/b9dbf744b7a66aa6238d",
+      "published_at": "2026-12-11T18:36:41+09:00",
+      "devto_id": 5238705,
+      "devto_url": "https://dev.to/hirodeath/a-loaded-font-is-not-enough-to-hide-the-expo-splash-screen-4efc",
+      "verified_at": "2026-12-11T09:36:40.691Z"
     }
   }
 }

@@ -6,11 +6,11 @@ tags:
   - SplashScreen
   - テスト
 private: false
-updated_at: null
-id: null
+updated_at: "2026-12-11T18:36:41+09:00"
+id: b9dbf744b7a66aa6238d
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 
 フォント読み込みが終わっても、認証確認を待っている画面はまだ表示できません。閉じる条件には、アプリが最初に表示する内容の準備を含めます。

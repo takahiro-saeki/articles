@@ -1,9 +1,10 @@
 ---
+devto_id: 5238705
 title: "A loaded font is not enough to hide the Expo splash screen"
-published: false
+published: true
 description: "A loaded font is not enough to hide the Expo splash screen"
 tags: expo, reactnative, javascript, testing
-canonical_url: null
+canonical_url: https://qiita.com/hiro123/items/b9dbf744b7a66aa6238d
 ---
 
 The first screen can still be waiting for authentication after its font has loaded. The hide condition needs to include readiness of the content the application intends to show first.

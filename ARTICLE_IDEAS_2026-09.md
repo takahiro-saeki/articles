@@ -215,7 +215,7 @@
 - T32: [AppStateのinactiveとbackgroundを、同じ復帰イベントとして扱わない](public/expo-appstate-platform-events.md) / [English](devto/expo-appstate-platform-events.md)（制作完成・Qiita・予定2026-12-10・公開確認済み（2026-12-10））
 - T33: [EAS Build・Submit・Updateの違いを、成功後にできるものから確認する](public/eas-build-submit-update-artifacts.md) / [English](devto/eas-build-submit-update-artifacts.md)（制作完成・Qiita・予定2026-12-08・公開確認済み（2026-12-08））
 - T34: [EAS Updateのerror recoveryは何を戻すか。iOSの復旧処理を7条件で確認する](articles/eas-update-error-recovery-boundary.md) / [English](devto/eas-update-error-recovery-boundary.md)（制作完成・Zenn・予定2026-12-12・予約済み）
-- T35: [SplashScreenを閉じる条件を、フォント読み込みから画面の準備完了へ広げる](public/expo-splash-screen-startup-race.md) / [English](devto/expo-splash-screen-startup-race.md)（制作完成・Qiita・予定2026-12-11・予約済み）
+- T35: [SplashScreenを閉じる条件を、フォント読み込みから画面の準備完了へ広げる](public/expo-splash-screen-startup-race.md) / [English](devto/expo-splash-screen-startup-race.md)（制作完成・Qiita・予定2026-12-11・公開確認済み（2026-12-11））
 - T36: [D1のbatchで更新0件は失敗にならない。ロールバックされる条件を実験する](articles/d1-batch-atomicity-boundary.md) / [English](devto/d1-batch-atomicity-boundary.md)（制作完成・Zenn・予定2026-09-25・公開確認済み（2026-10-08））
 - T37: [D1の複合インデックスを逆順にすると何が変わるか、検索計画で比べた](public/d1-composite-index-column-order.md) / [English](devto/d1-composite-index-column-order.md)（制作完成・Qiita・予定2026-09-16・公開確認済み（2026-10-08））
 - T38: [SQLiteの外部キーだけでは子のindexはできない。親削除の検索計画で確認する](public/sqlite-foreign-key-child-index.md) / [English](devto/sqlite-foreign-key-child-index.md)（制作完成・Qiita・予定2026-11-11・公開確認済み（2026-11-11））
