@@ -1,16 +1,18 @@
 ---
-title: "SplashScreenを閉じる条件を、フォント読み込みから画面の準備完了へ広げる"
+title: SplashScreenを閉じる条件を、フォント読み込みから画面の準備完了へ広げる
 tags:
-  - Expo
-  - ReactNative
+  - expo
+  - reactnative
   - SplashScreen
   - テスト
 private: false
-updated_at: "2026-12-11T18:36:41+09:00"
+updated_at: '2026-12-11T18:38:41+09:00'
 id: b9dbf744b7a66aa6238d
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 フォント読み込みが終わっても、認証確認を待っている画面はまだ表示できません。閉じる条件には、アプリが最初に表示する内容の準備を含めます。
