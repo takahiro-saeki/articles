@@ -588,6 +588,11 @@
       "devto_id": 5238705,
       "devto_url": "https://dev.to/hirodeath/a-loaded-font-is-not-enough-to-hide-the-expo-splash-screen-4efc",
       "verified_at": "2026-12-11T14:56:42.461Z"
+    },
+    "eas-update-error-recovery-boundary": {
+      "platform": "zenn",
+      "status": "awaiting_deployment",
+      "requested_at": "2026-12-12T12:40:30.199Z"
     }
   }
 }

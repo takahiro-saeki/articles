@@ -3,7 +3,7 @@ title: "EAS Updateのerror recoveryは何を戻すか。iOSの復旧処理を7�
 emoji: "🛟"
 type: "tech"
 topics: ["expo", "reactnative", "ios", "swift"]
-published: false
+published: true
 ---
 
 EAS Updateで壊れたJavaScriptを配ってしまったら、自動で以前の版へ戻るのでしょうか。`expo-updates`にはerror recoveryがありますが、画面表示前後で試せる復旧が変わります。新しい更新を起動する処理と、以前の更新へ戻す処理も別です。
