@@ -1,9 +1,10 @@
 ---
+devto_id: 5247656
 title: "What EAS Update error recovery can roll back: seven iOS pipeline cases"
-published: false
+published: true
 description: "Executing the original Swift recovery pipeline with explicit test doubles separates relaunch decisions from device recovery."
 tags: [expo, reactnative, ios, swift]
-canonical_url: "https://zenn.dev/hirodeath/articles/eas-update-error-recovery-boundary"
+canonical_url: https://zenn.dev/hirodeath/articles/eas-update-error-recovery-boundary
 ---
 
 If EAS Update distributes broken JavaScript, will the application automatically return to an earlier version? `expo-updates` includes error recovery, but the available recovery attempts change around the first displayed content. Launching a new update and falling back to a cached update are separate tasks.

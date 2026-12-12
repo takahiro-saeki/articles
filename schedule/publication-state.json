@@ -1,7 +1,7 @@
 {
   "last_zenn_publication": {
-    "slug": "nextjs-cache-response-experiment",
-    "published_at": "2026-12-05T13:53:40.113+09:00"
+    "slug": "eas-update-error-recovery-boundary",
+    "published_at": "2026-12-12T21:40:35.188+09:00"
   },
   "articles": {
     "node-esm-commonjs-boundaries": {
@@ -591,8 +591,12 @@
     },
     "eas-update-error-recovery-boundary": {
       "platform": "zenn",
-      "status": "awaiting_deployment",
-      "requested_at": "2026-12-12T12:40:30.199Z"
+      "status": "verified",
+      "canonical_url": "https://zenn.dev/hirodeath/articles/eas-update-error-recovery-boundary",
+      "published_at": "2026-12-12T21:40:35.188+09:00",
+      "devto_id": 5247656,
+      "devto_url": "https://dev.to/hirodeath/what-eas-update-error-recovery-can-roll-back-seven-ios-pipeline-cases-51hf",
+      "verified_at": "2026-12-12T12:41:02.133Z"
     }
   }
 }
