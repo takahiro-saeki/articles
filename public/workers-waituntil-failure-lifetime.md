@@ -1,16 +1,18 @@
 ---
-title: "WorkersのwaitUntilで202を返した後、失敗と完了はどこで確認するか"
+title: WorkersのwaitUntilで202を返した後、失敗と完了はどこで確認するか
 tags:
   - CloudflareWorkers
   - JavaScript
   - 非同期処理
   - テスト
 private: false
-updated_at: "2026-12-13T18:33:28+09:00"
+updated_at: '2026-12-13T18:35:14+09:00'
 id: 42c6272ab9d80130f7bf
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 waitUntilへPromiseを渡して202を返しても、後続処理の成功を返したことにはなりません。応答を読み終えた時点と、処理が完了・失敗した時点を別々に記録します。
