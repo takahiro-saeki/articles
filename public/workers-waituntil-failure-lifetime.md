@@ -6,11 +6,11 @@ tags:
   - 非同期処理
   - テスト
 private: false
-updated_at: null
-id: null
+updated_at: "2026-12-13T18:33:28+09:00"
+id: 42c6272ab9d80130f7bf
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 
 waitUntilへPromiseを渡して202を返しても、後続処理の成功を返したことにはなりません。応答を読み終えた時点と、処理が完了・失敗した時点を別々に記録します。

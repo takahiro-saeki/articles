@@ -1,8 +1,9 @@
 ---
+devto_id: 5253552
 title: "After a Worker returns 202 with waitUntil, where do failure and completion show up?"
-published: false
+published: true
 tags: cloudflare, javascript, async, testing
-canonical_url: null
+canonical_url: https://qiita.com/hiro123/items/42c6272ab9d80130f7bf
 ---
 
 Passing a Promise to waitUntil and returning 202 does not report the success of the background work. Record when the response has been consumed separately from when the work completes or fails.

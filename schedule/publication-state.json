@@ -597,6 +597,15 @@
       "devto_id": 5247656,
       "devto_url": "https://dev.to/hirodeath/what-eas-update-error-recovery-can-roll-back-seven-ios-pipeline-cases-51hf",
       "verified_at": "2026-12-12T14:42:56.197Z"
+    },
+    "workers-waituntil-failure-lifetime": {
+      "platform": "qiita",
+      "status": "verified",
+      "canonical_url": "https://qiita.com/hiro123/items/42c6272ab9d80130f7bf",
+      "published_at": "2026-12-13T18:33:28+09:00",
+      "devto_id": 5253552,
+      "devto_url": "https://dev.to/hirodeath/after-a-worker-returns-202-with-waituntil-where-do-failure-and-completion-show-up-4lnh",
+      "verified_at": "2026-12-13T09:33:28.027Z"
     }
   }
 }

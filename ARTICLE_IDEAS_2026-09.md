@@ -221,7 +221,7 @@
 - T38: [SQLiteの外部キーだけでは子のindexはできない。親削除の検索計画で確認する](public/sqlite-foreign-key-child-index.md) / [English](devto/sqlite-foreign-key-child-index.md)（制作完成・Qiita・予定2026-11-11・公開確認済み（2026-11-11））
 - T39: [D1の深いOFFSETをカーソルへ変える。読取り行数と途中挿入を比較する](articles/d1-offset-cursor-pagination.md) / [English](devto/d1-offset-cursor-pagination.md)（制作完成・Zenn・予定2026-10-03・公開確認済み（2026-10-08））
 - T40: [Durable Objectsへデータを分ける前に、D1の横断クエリを棚卸しする](public/durable-objects-d1-coordination.md) / [English](devto/durable-objects-d1-coordination.md)（制作完成・Qiita・予定2026-10-09・公開確認済み（2026-10-09））
-- T41: [WorkersのwaitUntilで202を返した後、失敗と完了はどこで確認するか](public/workers-waituntil-failure-lifetime.md) / [English](devto/workers-waituntil-failure-lifetime.md)（制作完成・Qiita・予定2026-12-13・予約済み）
+- T41: [WorkersのwaitUntilで202を返した後、失敗と完了はどこで確認するか](public/workers-waituntil-failure-lifetime.md) / [English](devto/workers-waituntil-failure-lifetime.md)（制作完成・Qiita・予定2026-12-13・公開確認済み（2026-12-13））
 - T42: [Cron Triggers・Queues・Workflowsを、失敗した後にどこから再開するかで選ぶ](articles/cloudflare-cron-queues-workflows.md) / [English](devto/cloudflare-cron-queues-workflows.md)（制作完成・Zenn・予定2026-10-05・公開確認済み（2026-10-08））
 - T43: [Workersのキャッシュを消しても応答が変わらない。ブラウザ側の保存と分けて確認する](public/cloudflare-cache-api-browser-cache.md) / [English](devto/cloudflare-cache-api-browser-cache.md)（制作完成・Qiita・予定2026-12-14・予約済み）
 - T44: [Idempotency Keyを付けるだけでは二重処理を防げない。結果の保存まで検証する](public/idempotency-key-result-storage.md) / [English](devto/idempotency-key-result-storage.md)（制作完成・Qiita・予定2026-10-10・公開確認済み（2026-10-10））
