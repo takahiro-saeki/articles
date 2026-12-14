@@ -2,7 +2,7 @@
 
 - 機能ID: scheduled-publishing
 - 対象: 個人リポジトリ takahiro-saeki/articles
-- 最終確認日: 2026-12-13 18:34 JST
+- 最終確認日: 2026-12-14 18:30 JST
 - 比較基準: main c393e18960b3712b655e01a646aea44aafeb2efb
 - 変更ブランチ: codex/weekly-zenn-qiita
 - Plane: [articles (ART)](https://app.plane.so/hiro-work/projects/d4c06eb2-dcab-4871-a8ff-53e3a5427398/issues/)。2026-10-08のユーザー依頼でhiro-workに作成。[運用Wiki](https://app.plane.so/hiro-work/projects/d4c06eb2-dcab-4871-a8ff-53e3a5427398/pages/3dbae505-c466-448f-9122-8611396127b4)へ同期・読み戻し確認済み。
@@ -38,7 +38,7 @@ API成功後に応答自体を失った場合はIDが保存できないため、
 
 個別のID・slug・期日とPlaneページの対応は [plane-tracking.json](plane-tracking.json) に保存する。予約の正本は引き続きGitで、Planeは運用の一覧と記録に使う。予定変更時は両方を更新する。ポイント管理はこのProjectで未設定のため、Work Pointsは新設しない。
 
-このチャットの定期実行「記事公開の点検・回復」（automation ID: `automation`）を毎日09:30・13:30 JST、12/15の最終確認まで有効化した。GitHub Actionsによる公開とは別に、当日と期限超過の未完了記事を確認する。
+このチャットの定期実行「記事公開の点検・回復」（automation ID: `automation`）で、GitHub Actionsとは別に当日分と期限超過分を確認した。12/14の全90組の照合をもって定期点検を終了する。
 
 - 実行中のrunがある場合は重複起動しない。
 - 未開始・失敗時は公開先と既存IDを確認し、対象の予約日で既存workflowを1回再実行する。過去のQiita未公開や英語・canonicalだけの失敗も既存IDを使って回復する。
@@ -51,7 +51,7 @@ GitHub Actionsの予約実行には遅延があるため09:00は目標時刻で�
 
 - 実装: main反映済み（初回2ecfa9a、結果反映2a88b12、待機ジョブのcheckout修正1827ba3）。再実行37710179409でメタデータ保存まで確認。
 - 検証: publisherの12ケース、90組dry-run、180本文・タイトル不変、frontmatter・canonical・タグ数・コードフェンス・重複・予約日を照合。
-- 配信: 予約workflowはactive。10/8のQiita公開と既存英語版canonical更新をworkflowの公開API照合とログアウト状態のブラウザで確認済み。週1回のZennは10/17・10/24・10/31・11/7・11/14・11/21・11/28・12/5・12/12の公開を確認した。残りは12/13・12/14のQiitaとdev.to。
+- 配信: 予約workflowはactive。10/8のQiita公開と既存英語版canonical更新をworkflowの公開API照合とログアウト状態のブラウザで確認済み。週1回のZennは10/17・10/24・10/31・11/7・11/14・11/21・11/28・12/5・12/12の公開を確認した。12/13・12/14のQiitaとdev.toも公開済み。
 - Webアプリ画面・iOS・Android・Cloudflare構成: 対象外。
 - 検証結果・実公開URL: [移行記録](../../../production/2026-09/scheduling/weekly-zenn/README.md)。
 
@@ -616,3 +616,11 @@ T29は17:11 JST開始の予約runで公開された。Qiitaは17:11:41 JST、dev
 2026-12-13 18:34 JSTに認証なしの日英実ページと公開APIでHTTP 200を確認した。APIの本文、タイトル、著者がmain 1c98b4c と一致し、英語版のAPIとHTMLのcanonicalはQiitaの実公開URLに一致した。手動runでテスト12件が成功し、両言語の公開検証が完了した。
 
 公開確認済み89/90組。10/8〜12/13の期日到来67組に未完了はない。12/12までの66組は前回の証拠と本文、既存ID、公開日時が一致した。残りは12/14のQiitaとdev.toの1組。 [点検記録](../../../production/2026-09/scheduling/publication-check-2026-12-13.json)／[ART-67](https://app.plane.so/hiro-work/browse/ART-67/)
+
+### 2026-12-14の公開確認と全件完了
+
+12/14分T43の予約runは18:27 JSTの点検時点で未開始だった。公開先と既存IDを確認し、18:28 JSTに12/14分を1回実行した。Qiitaは18:28:20 JST、dev.toは18:28:22 JSTに公開された。 [Qiita](https://qiita.com/hiro123/items/04e2678cbd7e2fc6c588)／[dev.to](https://dev.to/hirodeath/deleting-a-workers-cache-did-not-change-the-response-separate-browser-storage-from-worker-storage-3ean)／[回復run](https://github.com/takahiro-saeki/articles/actions/runs/49254485071)
+
+2026-12-14 18:30 JSTまでに日英90組・180ページと公開APIを認証なしで照合した。英語90本のcanonicalはそれぞれの日本語公開URLと一致した。12/14分は公開APIの本文・タイトル・著者・保存された記事IDを確認し、手動runでテスト12件が成功した。
+
+90/90組の公開確認が完了した。日本語はQiita 62本とZenn 28本、英語はdev.to 90本。10/8以降の68組と、それ以前の22組を照合し、未完了・期限超過・今後の公開予定は0組。10/17以降の毎週土曜に予定したZenn 9本も公開を確認した。 [点検記録](../../../production/2026-09/scheduling/publication-check-2026-12-14.json)／[ART-68](https://app.plane.so/hiro-work/browse/ART-68/)／[ART-1](https://app.plane.so/hiro-work/browse/ART-1/)
