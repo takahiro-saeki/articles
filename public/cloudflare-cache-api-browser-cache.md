@@ -1,16 +1,18 @@
 ---
-title: "Workersのキャッシュを消しても応答が変わらない。ブラウザ側の保存と分けて確認する"
+title: Workersのキャッシュを消しても応答が変わらない。ブラウザ側の保存と分けて確認する
 tags:
   - CloudflareWorkers
   - HTTP
   - キャッシュ
   - JavaScript
 private: false
-updated_at: "2026-12-14T18:28:20+09:00"
+updated_at: '2026-12-14T18:32:14+09:00'
 id: 04e2678cbd7e2fc6c588
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 WorkersのCache APIから応答を削除しても、ブラウザのHTTPキャッシュまでは消えません。応答内容だけを見ると削除に失敗したように見えるので、Workerへ届いた回数と、元データを取得した回数を分けて確認します。
