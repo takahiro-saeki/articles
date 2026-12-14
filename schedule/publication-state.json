@@ -606,6 +606,15 @@
       "devto_id": 5253552,
       "devto_url": "https://dev.to/hirodeath/after-a-worker-returns-202-with-waituntil-where-do-failure-and-completion-show-up-4lnh",
       "verified_at": "2026-12-13T13:16:08.306Z"
+    },
+    "cloudflare-cache-api-browser-cache": {
+      "platform": "qiita",
+      "status": "verified",
+      "canonical_url": "https://qiita.com/hiro123/items/04e2678cbd7e2fc6c588",
+      "published_at": "2026-12-14T18:28:20+09:00",
+      "devto_id": 5261144,
+      "devto_url": "https://dev.to/hirodeath/deleting-a-workers-cache-did-not-change-the-response-separate-browser-storage-from-worker-storage-3ean",
+      "verified_at": "2026-12-14T09:28:20.399Z"
     }
   }
 }

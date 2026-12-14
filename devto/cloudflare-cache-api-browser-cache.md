@@ -1,8 +1,9 @@
 ---
+devto_id: 5261144
 title: "Deleting a Worker's cache did not change the response: separate browser storage from Worker storage"
-published: false
+published: true
 tags: cloudflare, http, caching, javascript
-canonical_url: null
+canonical_url: https://qiita.com/hiro123/items/04e2678cbd7e2fc6c588
 ---
 
 Deleting a response through the Workers Cache API does not clear a browser's HTTP cache. Looking only at the response body can make a successful deletion look ineffective. Count requests reaching the Worker separately from reads of the original data.

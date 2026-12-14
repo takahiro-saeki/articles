@@ -6,11 +6,11 @@ tags:
   - キャッシュ
   - JavaScript
 private: false
-updated_at: null
-id: null
+updated_at: "2026-12-14T18:28:20+09:00"
+id: 04e2678cbd7e2fc6c588
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 
 WorkersのCache APIから応答を削除しても、ブラウザのHTTPキャッシュまでは消えません。応答内容だけを見ると削除に失敗したように見えるので、Workerへ届いた回数と、元データを取得した回数を分けて確認します。
